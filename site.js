@@ -103,6 +103,7 @@ if (typeof document !== "undefined") (function () {
       var r = el.getBoundingClientRect(), mid = (r.top + scrollY + Math.min(r.height, innerHeight) / 2) / docH;
       var dark = W.isDark(mid); el.classList.toggle("z-dark", dark); el.classList.toggle("z-light", !dark);
     });
+    placeOpen();
   }
 
   /* ---- depth gauge ---- */
@@ -202,7 +203,9 @@ if (typeof document !== "undefined") (function () {
     var b = e.target.closest("[data-species]"); if (!b) return;
     var s = SP.filter(function (x) { return x.id === b.dataset.species; })[0]; if (s) openCard(s, b);
   });
-  var LEFTY = { catfish: 1, sheepshead: 1, char: 1 }, STILL = { oyster: 1, scallop: 1, "blue-crab": 1, lobster: 1, flounder: 1, halibut: 1 };
+  var LEFTY = { catfish: 1, sheepshead: 1, char: 1 }, STILL = { oyster: 1, scallop: 1, "blue-crab": 1, lobster: 1, halibut: 1 };
+  // OPEN fish swim only through clear water: a lane with no text, photos or buttons across the whole width.
+  var OPEN = { flounder: 1 };
   if (school) {
     SP.filter(function (s) { return !s.fresh; }).forEach(function (s, i) {
       var b = document.createElement("button"); b.className = "fish"; b.dataset.species = s.id;
@@ -212,11 +215,32 @@ if (typeof document !== "undefined") (function () {
       school.appendChild(b);
       var still = !!STILL[s.id];
       fish.push({ el: b, s: s, w: s.w, x: still ? (i % 2 ? .72 : .08) : Math.random(), dir: LEFTY[s.id] ? 1 : -1, v: still ? 0 : 10 + Math.random() * 16, ph: Math.random() * 6.28,
-        base: Math.max(.22, 1 - .78 * Math.min(1, Math.max(0, (s.at - 150) / 1100))) });
+        base: Math.max(.22, 1 - .78 * Math.min(1, Math.max(0, (s.at - 150) / 1100))), open: !!OPEN[s.id] });
+      if (OPEN[s.id]) b.querySelector("img").addEventListener("load", function () { placeOpen(); }, { once: true });
     });
   }
   function sizeFish() { var k = innerWidth < 700 ? .6 : innerWidth < 1100 ? .8 : 1; fish.forEach(function (f) { f.el.style.width = Math.round(f.w * k) + "px"; f.px = f.w * k; }); }
   sizeFish();
+  var BLOCK = "main h1,main h2,main h3,main p,main li,main blockquote,main figure,main .ph,main iframe,main .btn,main .logo,main .frame,main .reel,main .pin-spacer,main .status,main .fresh-fish,footer .wrap";
+  function placeOpen() {
+    var mine = fish.filter(function (f) { return f.open; }); if (!mine.length || !school) return;
+    var sr = school.getBoundingClientRect(), H = sr.height, pad = 18, blocks = [];
+    document.querySelectorAll(BLOCK).forEach(function (el) { var r = el.getBoundingClientRect(); if (r.width && r.height) blocks.push([r.top - sr.top, r.bottom - sr.top]); });
+    mine.forEach(function (f) {
+      var im = f.el.querySelector("img"), h = f.px * (im.naturalWidth ? im.naturalHeight / im.naturalWidth : .6);
+      var lo = W.posOf(f.s.d[0]) * H + pad, hi = W.posOf(f.s.d[1]) * H - h - pad, want = W.posOf(f.s.at) * H;
+      function clear(y) { for (var i = 0; i < blocks.length; i++) if (blocks[i][0] < y + h + pad && blocks[i][1] > y - pad) return false; return true; }
+      // search outward from its usual depth for the nearest clear lane inside its real depth range
+      for (var k = 0; k < H; k += 4) for (var j = 0; j < 2; j++) {
+        var y = j ? want - k : want + k;
+        if (y >= lo && y <= hi && clear(y)) {
+          f.el.style.top = y + "px"; f.lane = [y, y + h];
+          f.el.querySelector(".tag").textContent = f.s.name + ", " + Math.round(W.depthAt(y / H)) + " ft";
+          return;
+        }
+      }
+    });
+  }
   addEventListener("pointermove", function (e) { mx = e.clientX; my = e.clientY; }, { passive: true });
   var lastT = 0;
   function swim(t) {
