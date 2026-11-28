@@ -2,11 +2,8 @@
 (function (root) {
   // Minutes after midnight, Eastern time. 0=Sun ... 5=Fri, 6=Sat
   var HOURS = { 5: [600, 1080], 6: [600, 780] };
-  // Add a date here whenever the shop takes a weekend off.
-  var CLOSED = {
-    "2026-11-27": "Closed for Thanksgiving weekend",
-    "2026-11-28": "Closed for Thanksgiving weekend"
-  };
+  // Add a date here whenever the shop takes a weekend off, e.g. "2026-12-25": "Closed for Christmas"
+  var CLOSED = {};
   var DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 
   function t(m) { var h = Math.floor(m / 60), mm = m % 60, ap = h >= 12 ? "pm" : "am"; h = h % 12 || 12; return h + (mm ? ":" + String(mm).padStart(2, "0") : "") + ap; }
@@ -84,7 +81,7 @@ if (typeof document !== "undefined") (function () {
       el.dataset.state = s.state;
       el.querySelector(".sb-label").textContent = s.label;
       el.querySelector(".sb-sub").textContent = s.sub;
-      var c = el.querySelector(".sb-count"); if (c) c.textContent = s.state === "closed" && s.minsToOpen > 0 ? "Doors open in " + BMS.countdown(s.minsToOpen) : "Come on by, the case is full";
+      var c = el.querySelector(".sb-count"); if (c) c.textContent = s.state === "closed" && s.minsToOpen > 0 ? "Doors open in " + BMS.countdown(s.minsToOpen) : "Come on by, the fish is fresh";
     });
     var wd = BMS.nyParts(new Date()).wd;
     document.querySelectorAll("[data-day]").forEach(function (el) { el.classList.toggle("today", +el.dataset.day === wd); });
@@ -185,7 +182,7 @@ if (typeof document !== "undefined") (function () {
       card = document.createElement("dialog"); card.className = "fieldcard"; card.setAttribute("data-lenis-prevent", ""); card.setAttribute("aria-labelledby", "fc-name");
       card.innerHTML = "<div class='fc-art'><img alt=''><button class='fc-close' aria-label='Close'>&times;</button></div><div class='fc-body'><h3 id='fc-name'></h3><p class='fc-sci'></p>" +
         "<div class='fc-depth'><div class='fc-bar'><i></i></div><small><span>Surface</span><span class='fc-range'></span><span>2,000 ft</span></small></div><p class='fc-note'></p>" +
-        "<p class='fc-often'>Often in our case. The Wednesday email lists exactly what came in this week.</p><p><a class='btn btn-buoy' href='index.html#weekly'>Get the weekly catch list</a></p><p class='fc-credit'></p></div>";
+        "<p class='fc-often'>Often in stock. Join our weekly email list for this week\'s fresh catch.</p><p><a class='btn btn-buoy' href='index.html#weekly'>Get the weekly catch list</a></p><p class='fc-credit'></p></div>";
       document.body.appendChild(card);
       card.querySelector(".fc-close").onclick = function () { card.close(); };
       card.addEventListener("click", function (e) { if (e.target === card) card.close(); });

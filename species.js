@@ -1,4 +1,4 @@
-/* Species Black Mountain Seafood often carries (from the shop chalkboard; the case changes weekly).
+/* Species Black Mountain Seafood often carries (from the shop chalkboard; the selection changes weekly).
    d = typical depth range in feet (approximate), at = depth where it swims on the page.
    fresh = freshwater fish, shown in the mountain-lakes inlet instead of the ocean column.
    Pictures: NOAA Fisheries and USFWS (public domain) unless credit says otherwise. */
@@ -17,7 +17,7 @@ window.SPECIES = [
   {id:"rockfish", name:"Rockfish", sci:"Morone saxatilis", img:"rockfish", d:[0,100], at:74, w:230, note:"Striped bass, called rockfish along the mid-Atlantic."},
   {id:"flounder", name:"Flounder", sci:"Paralichthys dentatus", img:"flounder", d:[0,500], at:88, w:200, note:"A flatfish that lies on the sand with both eyes on one side."},
   {id:"wahoo", name:"Wahoo", sci:"Acanthocybium solandri", img:"wahoo", d:[0,400], at:105, w:260, note:"One of the fastest fish in the sea. Firm, white and mild."},
-  {id:"argentine-shrimp", name:"Argentine pinks", sci:"Pleoticus muelleri", img:"argentine-shrimp", d:[10,330], at:125, w:150, note:"Argentine red shrimp. Sweet like lobster, cooks in half the time.", credit:"Photo: Assianir, CC BY-SA 3.0"},
+  {id:"argentine-shrimp", name:"Argentine pinks", sci:"Pleoticus muelleri", img:"argentine-shrimp", d:[10,330], at:125, w:150, note:"Argentine red shrimp. Sweet like lobster, cooks in half the time.", credit:"Photo supplied by Black Mountain Seafood"},
   {id:"triggerfish", name:"Triggerfish", sci:"Balistes capriscus", img:"triggerfish", d:[30,330], at:145, w:180, note:"Gray triggerfish from reefs and wrecks. Clean, sweet fillets."},
   {id:"black-sea-bass", name:"Black sea bass", sci:"Centropristis striata", img:"black-sea-bass", d:[6,425], at:165, w:190, note:"A reef fish with delicate white meat."},
   {id:"tuna", name:"Tuna", sci:"Thunnus thynnus", img:"bluefin-tuna", d:[0,1600], at:190, w:280, note:"Bluefin tuna roam from the surface to deep water. Sear it rare."},
