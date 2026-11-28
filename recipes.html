@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Recipe Box | Black Mountain Seafood</title>
-<meta name="description" content="Seafood recipes from Black Mountain Seafood: Friday fish fry, shrimp and grits, brown butter scallops, oysters, gumbo and more.">
-<link rel="icon" href="img/logo.jpg">
+<meta name="description" content="Seafood recipes from Black Mountain Seafood: quick and easy fish fry, pan-seared white fish with olive and caper dressing, shrimp and grits, gumbo and more.">
+<link rel="icon" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=9">
+<link rel="stylesheet" href="site.css?v=10">
 <style>
 .phero{padding:clamp(130px,16vw,170px) 0 clamp(50px,7vw,80px);text-align:center}
 .phero h1{font-size:clamp(46px,9vw,112px);margin:0 auto 18px;max-width:14ch}
@@ -50,6 +50,8 @@
 .sheet ul li::before{content:"";width:18px;height:18px;border-radius:5px;border:2px solid var(--line);flex:none;margin-top:3px}
 .sheet ul li.got{opacity:.5;text-decoration:line-through}
 .sheet ul li.got::before{background:var(--ink);border-color:var(--ink)}
+.sheet ul li.sub{background:none;cursor:default;font-weight:700;padding:10px 0 0}
+.sheet ul li.sub::before{display:none}
 .serv{display:flex;align-items:center;gap:10px;font-weight:700}
 .serv button,.sheet .x{display:grid;place-items:center;border-radius:50%;border:0;background:var(--ink);color:#fff;cursor:pointer}
 .serv button{width:38px;height:38px}
@@ -88,7 +90,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="hdr">
   <div class="wrap hdr-in">
-    <a class="brand" href="index.html" aria-label="Black Mountain Seafood home"><img src="img/logo.jpg" alt=""><b>Black Mountain Seafood</b></a>
+    <a class="brand" href="index.html" aria-label="Black Mountain Seafood home"><img src="img/mark.jpg" alt=""><b>Black Mountain Seafood</b></a>
     <button class="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
     <nav class="nav" aria-label="Main">
       <a href="index.html">Home</a>
@@ -103,7 +105,7 @@
 <main id="main">
 <section class="phero">
   <div class="wrap">
-    <h1 class="split">Cook it like you caught it.</h1>
+    <h1 class="split">Let&rsquo;s Get Cooking</h1>
     <p class="lede">Whenever someone asks &ldquo;what's your best fish fry recipe?&rdquo; we send them here. Tap a card for the full recipe, check off ingredients as you shop, and scale it for your crew.</p>
     <div class="card-stack" aria-hidden="true"><span></span><span></span><span>Fish Fry</span></div>
     <p class="stat"><span data-status></span></p>
@@ -173,7 +175,7 @@
   <div class="wrap">
     <div class="floor-grid">
       <div>
-        <a class="brand" href="index.html"><img src="img/logo.jpg" alt=""><b>Black Mountain Seafood</b></a>
+        <a class="brand" href="index.html"><img src="img/mark.jpg" alt=""><b>Black Mountain Seafood</b></a>
         <p class="tag">Give thanks for fish.</p>
         <p>Fresh Atlantic catch and more, every Friday and Saturday in Black Mountain, NC.</p>
         <div class="socials">
@@ -185,21 +187,26 @@
       </div>
       <div><h4>Hours</h4><ul><li>Friday 10am to 6pm</li><li>Saturday 10am to 1pm</li><li><span data-status></span></li></ul></div>
       <div><h4>Find us</h4><ul><li>213 E State St</li><li>Black Mountain, NC 28711</li><li><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Black+Mountain+Seafood,+213+E+State+St,+Black+Mountain,+NC+28711" target="_blank" rel="noopener">Get directions</a></li><li><a href="tel:+18284171057">(828) 417-1057</a></li><li><a href="mailto:hello@blackmountainseafood.com">hello@blackmountainseafood.com</a></li></ul></div>
-      <div><h4>Explore</h4><ul><li><a href="visit.html">Visit and FAQ</a></li><li><a href="recipes.html">Recipe box</a></li><li><a href="story.html">Our story</a></li><li><a href="index.html#weekly">Weekly email</a></li><li><a href="https://www.blackmountainnews.com/story/news/2026/07/24/black-mountain-seafoods-new-owners-want-to-carry-on-legacy/91020029007/" target="_blank" rel="noopener">In the news</a></li><li><a href="https://www.explorethevalley.org/" target="_blank" rel="noopener">Chamber member</a></li></ul></div>
+      <div><h4>Explore</h4><ul><li><a href="visit.html">Visit and FAQ</a></li><li><a href="recipes.html">Recipe box</a></li><li><a href="story.html">Our story</a></li><li><a href="index.html#weekly">Weekly email</a></li><li><a href="https://blackmountainmarket.org/" target="_blank" rel="noopener">BM Tailgate Market</a></li><li><a href="https://www.explorethevalley.org/" target="_blank" rel="noopener">Chamber member</a></li></ul></div>
     </div>
     <div class="floor-bottom"><span>&copy; <span data-year>2026</span> Black Mountain Seafood</span><span>Site by <a href="https://jrns-hub.github.io/bearly-technical/" target="_blank" rel="noopener">Bearly Technical</a></span></div>
-    <p class="credits">Species illustrations: NOAA Fisheries and U.S. Fish &amp; Wildlife Service (public domain); branzino by Almae scientia (CC BY 4.0); Argentine red shrimp photo by Assianir (CC BY-SA 3.0), via Wikimedia Commons.</p>
+    <p class="credits">Species illustrations: NOAA Fisheries and U.S. Fish &amp; Wildlife Service (public domain); branzino by Almae scientia (CC BY 4.0), via Wikimedia Commons. Wild Argentine red shrimp photo supplied by Black Mountain Seafood.</p>
   </div>
 </footer>
 
 <script>
 /* Recipes live here. To add one: copy a block, give it a new id, point img at a photo in img/. qty is per the base "serves". */
 var RECIPES = [
- {id:"fish-fry",title:"Friday Fish Fry",img:"f-fish-fry.jpg",tags:["fried"],time:"35 min",serves:4,
-  desc:"Crispy cornmeal-crusted fillets. Works with flounder, whiting, catfish or any mild white fish from the case.",
-  ing:[[2,"lb","mild white fish fillets"],[1,"cup","buttermilk"],[1,"cup","fine cornmeal"],[0.5,"cup","all-purpose flour"],[1,"tsp","salt"],[1,"tsp","paprika"],[0.5,"tsp","garlic powder"],[0.25,"tsp","cayenne"],[null,"","Neutral oil for frying"],[null,"","Lemon wedges and tartar sauce"]],
-  steps:["Cut fish into hand-sized pieces, pat dry and soak in buttermilk for 15 minutes.","Whisk cornmeal, flour and spices in a shallow dish.","Heat 1 inch of oil to 350&deg;F in a heavy skillet.","Lift fish from the buttermilk, let it drip, then press into the cornmeal mix on both sides.","Fry in batches 2 to 3 minutes per side until deep golden. Drain on a rack and salt right away."],
-  tip:"Don't crowd the pan. Too many pieces drop the oil temperature and you get greasy fish instead of crispy fish."},
+ {id:"fish-fry",title:"Quick and Easy Fish Fry",img:"f-fish-fry.jpg",tags:["fried"],time:"30 min",serves:4,
+  desc:"Crispy, golden breaded fillets from a cast iron skillet, with a homemade tartar sauce.",
+  ing:[[1,"pound","skinless, mild, white fish: flounder, cod, haddock, or sea bass"],[null,"","1 to 2 eggs"],[0.25,"cup","all-purpose flour"],[1,"cup","bread crumbs"],[null,"","Any spices you prefer: salt and pepper, Old Bay, garlic powder, cayenne"],[0.25,"cup","avocado oil"],[null,"","Lemon for serving"],
+    "Tartar sauce",[1,"cup","mayonnaise"],[0.333,"cup","finely chopped dill pickles"],[1,"Tbsp","lemon juice"],[1,"tsp","Dijon mustard"],[1,"tsp","finely chopped capers (optional)"],[null,"","Salt and pepper to taste"]],
+  steps:["Pat dry fish with paper towel.","Sprinkle salt and pepper over fish.","Assemble 3 plates: one with flour, one with bread crumbs plus seasonings, and another empty.","Whisk egg in a bowl big enough to fit the fish. Keep another egg handy if you run out of egg wash.","Coat fish in flour, then egg wash, then bread crumbs. Make sure the fish is completely breaded and place it on the extra plate. Continue until all the fish are breaded.","Heat oil over medium heat in a cast iron skillet or frying pan. To check if the oil is hot enough, sprinkle a dash of bread crumbs in the skillet. It should bubble.","Drop fish and cook 3 to 4 minutes per side depending on thickness. Make sure the fish are not touching each other. Work in batches if necessary.","Fish should be golden brown. Place on a paper towel lined plate. Serve hot with lemon on the side.","Tartar sauce: combine all of the ingredients in a bowl. Refrigerate for at least 30 minutes before serving."],
+  tip:"Stir the tartar sauce together first so it gets its 30 minutes in the fridge while you bread and fry."},
+ {id:"pan-seared",title:"Pan-Seared White Fish with Olive & Caper Dressing",img:"pan-seared.jpg",tags:["seared"],time:"30 min",serves:4,
+  desc:"Golden fillets under a bright, herby dressing of crisped capers, green olives and lemon.",
+  ing:[[0.333,"cup","extra-virgin olive oil, for the dressing"],[2,"Tbsp","extra-virgin olive oil, for the pan"],[0.5,"cup","pitted green olives, roughly chopped if large"],[2,"Tbsp","capers, drained"],[1,"","garlic clove, finely chopped or grated"],[0.5,"cup","fresh parsley, chopped"],[0.5,"cup","fresh basil leaves, chopped"],[2,"Tbsp","fresh oregano leaves, chopped"],[2,"Tbsp","champagne vinegar"],[2,"tsp","lemon zest"],[1,"Tbsp","fresh lemon juice"],[null,"","Crushed red pepper flakes"],[null,"","Fine pink Himalayan salt and freshly ground black pepper"],[4,"","black sea bass or halibut fillets (6 ounces each)"]],
+  steps:["<b>Prepare the olive and caper dressing.</b> In a large skillet over medium heat, combine 1 tablespoon of the olive oil, the olives and capers. Cook, stirring occasionally, until the capers are beginning to crisp, 4 to 6 minutes. Add the garlic and cook until fragrant, about 1 minute more.","Transfer the mixture to a medium bowl. Add &frac13; cup of the olive oil, the parsley, basil, oregano, vinegar, and lemon zest and juice. Season with red pepper flakes, salt and pepper. Stir to combine well and set aside.","<b>Cook the fish.</b> Pat the fish dry and season it all over with salt and pepper. Heat the remaining 1 tablespoon olive oil in the same skillet over medium-high heat. When the oil shimmers, add the fish and cook until browned and cooked through, 3 to 4 minutes per side.","<b>Plate and serve.</b> Divide the fish among plates and drizzle any oil from the skillet over the top. Spoon the olive and caper dressing over the fish. Serve."]},
  {id:"shrimp-grits",title:"Shrimp and Grits",img:"f-shrimp-grits.jpg",tags:["bowl","quick"],time:"30 min",serves:4,
   desc:"Creamy grits, garlicky shrimp and a little bacon. A southern classic that's faster than you think.",
   ing:[[1,"lb","shrimp, peeled and deveined"],[1,"cup","stone-ground grits"],[4,"cups","water or stock"],[1,"cup","shredded sharp cheddar"],[2,"Tbsp","butter"],[4,"slices","bacon, chopped"],[3,"cloves","garlic, minced"],[1,"","lemon, juiced"],[3,"","green onions, sliced"]],
@@ -221,7 +228,7 @@ var RECIPES = [
   steps:["Mix all the spices and salt.","Brush salmon with melted butter and coat the tops heavily with spice mix.","Heat a cast-iron skillet over medium-high until very hot.","Cook spice-side down 3 minutes, flip and cook 3 to 4 more until it just flakes.","Rest 2 minutes and serve with lemon."],
   tip:"Open a window. Blackening is supposed to smoke a little, that's the flavor."},
  {id:"gumbo",title:"Seafood Gumbo",img:"f-gumbo.jpg",tags:["bowl"],time:"1 hr 30 min",serves:6,
-  desc:"Dark roux, the holy trinity and whatever's freshest in the case.",
+  desc:"Dark roux, the holy trinity and whatever's freshest that week.",
   ing:[[0.5,"cup","oil"],[0.5,"cup","flour"],[1,"","onion, diced"],[1,"","green bell pepper, diced"],[3,"ribs","celery, diced"],[4,"cloves","garlic"],[6,"cups","seafood or chicken stock"],[0.5,"lb","andouille, sliced"],[1,"lb","shrimp"],[1,"lb","white fish or crab"],[2,"","bay leaves"],[1,"Tbsp","Cajun seasoning"],[null,"","Cooked rice and filé or green onion"]],
   steps:["Stir oil and flour in a heavy pot over medium heat, constantly, until it's the color of milk chocolate (20 to 30 minutes).","Add onion, pepper and celery, cook 5 minutes, then garlic.","Slowly whisk in stock. Add sausage, bay leaves and seasoning. Simmer 45 minutes.","Add fish and shrimp in the last 5 minutes so they stay tender.","Serve over rice."],
   tip:"If you see black flecks in the roux, it burned. Start over, it's worth it."},
@@ -253,13 +260,13 @@ var RECIPES = [
   function frac(n){if(n==null)return"";var w=Math.floor(n+1e-9),f=n-w,F=[[.125,"&#8539;"],[.25,"&frac14;"],[.333,"&#8531;"],[.5,"&frac12;"],[.667,"&#8532;"],[.75,"&frac34;"]],best=null;
     if(f<.07)return String(w||"");if(f>.93)return String(w+1);F.forEach(function(x){if(!best||Math.abs(x[0]-f)<Math.abs(best[0]-f))best=x;});return (w?w+" ":"")+best[1];}
   function draw(){var k=serv/cur.serves;document.getElementById("m-serv").textContent=serv;
-    document.getElementById("m-ing").innerHTML=cur.ing.map(function(i){var q=i[0]==null?"":frac(i[0]*k);return "<li><span><b>"+q+(i[1]?" "+i[1]:"")+"</b> "+i[2]+"</span></li>";}).join("");}
+    document.getElementById("m-ing").innerHTML=cur.ing.map(function(i){if(typeof i==="string")return "<li class='sub'>"+i+"</li>";var q=i[0]==null?"":frac(i[0]*k);return "<li><span><b>"+q+(i[1]?" "+i[1]:"")+"</b> "+i[2]+"</span></li>";}).join("");}
   function open(r,btn){cur=r;serv=r.serves;opener=btn;
     document.getElementById("m-img").src="img/"+r.img;document.getElementById("m-img").alt=r.title;document.getElementById("m-img").style.objectPosition=r.pos||"";
     document.getElementById("m-tag").textContent=r.tags.map(function(t){return LBL[t];}).concat(r.time).join(", ");
     document.getElementById("m-title").textContent=r.title;document.getElementById("m-desc").textContent=r.desc;
     document.getElementById("m-steps").innerHTML=r.steps.map(function(s){return"<li>"+s+"</li>";}).join("");
-    document.getElementById("m-tip").innerHTML="<b>Counter tip:</b> "+r.tip;
+    var tp=document.getElementById("m-tip");tp.hidden=!r.tip;tp.innerHTML=r.tip?"<b>Counter tip:</b> "+r.tip:"";
     document.getElementById("m-share").href="mailto:?subject="+encodeURIComponent(r.title+" from Black Mountain Seafood")+"&body="+encodeURIComponent("Thought you'd like this one: "+location.href.split("#")[0]+"#"+r.id);
     draw();M.classList.add("on");document.documentElement.style.overflow="hidden";M.querySelector(".x").focus();history.replaceState(null,"","#"+r.id);}
   function close(){M.classList.remove("on");document.documentElement.style.overflow="";history.replaceState(null,"",location.pathname);if(opener)opener.focus();}
@@ -267,7 +274,7 @@ var RECIPES = [
   M.querySelector(".x").onclick=close;M.addEventListener("click",function(e){if(e.target===M)close();});
   addEventListener("keydown",function(e){if(e.key==="Escape"&&M.classList.contains("on"))close();});
   M.querySelectorAll("[data-s]").forEach(function(b){b.onclick=function(){serv=Math.max(1,Math.min(24,serv+ +b.dataset.s));draw();};});
-  document.getElementById("m-ing").addEventListener("click",function(e){var li=e.target.closest("li");if(li)li.classList.toggle("got");});
+  document.getElementById("m-ing").addEventListener("click",function(e){var li=e.target.closest("li");if(li&&!li.classList.contains("sub"))li.classList.toggle("got");});
   document.querySelectorAll(".filters button").forEach(function(b){b.onclick=function(){
     document.querySelectorAll(".filters button").forEach(function(x){x.setAttribute("aria-pressed",x===b);});
     grid.querySelectorAll(".rc").forEach(function(c){var on=b.dataset.f==="all"||c.dataset.tags.split(" ").indexOf(b.dataset.f)>-1;c.classList.toggle("hidden",!on);if(on&&window.gsap)gsap.fromTo(c,{opacity:0,y:20},{opacity:1,y:0,duration:.45});});
@@ -279,6 +286,6 @@ var RECIPES = [
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
-<script src="site.js?v=9"></script>
+<script src="site.js?v=10"></script>
 </body>
 </html>

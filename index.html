@@ -6,12 +6,12 @@
 <title>Black Mountain Seafood | Fresh Atlantic catch every Friday + Saturday</title>
 <meta name="description" content="Local fish shop at 213 E State St in Black Mountain, NC. Fresh Atlantic catch every Friday 10-6 and Saturday 10-1. Join the weekly email to see the catch and pre-order.">
 <meta property="og:title" content="Black Mountain Seafood">
-<meta property="og:description" content="Give thanks for fish. Fresh Atlantic catch brought to the mountains every Friday and Saturday.">
+<meta property="og:description" content="Fresh Atlantic catch + more brought to the mountains every Friday and Saturday.">
 <meta property="og:image" content="img/logo.jpg">
-<link rel="icon" href="img/logo.jpg">
+<link rel="icon" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=9">
+<link rel="stylesheet" href="site.css?v=10">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SeafoodRestaurant","additionalType":"https://schema.org/Store","name":"Black Mountain Seafood","image":"img/logo.jpg","telephone":"+1-828-417-1057","email":"hello@blackmountainseafood.com","address":{"@type":"PostalAddress","streetAddress":"213 E State St","addressLocality":"Black Mountain","addressRegion":"NC","postalCode":"28711","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"10:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"13:00"}],"sameAs":["https://www.instagram.com/blackmountainseafood/","https://www.facebook.com/profile.php?id=61583040272928"]}</script>
 <style>
 /* fish swim behind main: let clicks fall through empty water */
@@ -20,6 +20,10 @@
 .dive .floor :is(a,p,li,h4){pointer-events:auto}
 
 .acts{display:flex;flex-wrap:wrap;gap:10px}
+.hero-soc{display:flex;align-items:center;gap:12px;margin-top:22px;font-weight:700}
+.hero-soc a{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.7);color:var(--ink);box-shadow:0 10px 24px -12px rgba(2,18,32,.55);transition:transform .25s,background .25s}
+.hero-soc a:hover{transform:translateY(-3px);background:#fff}
+.hero-soc svg{width:22px;height:22px;fill:currentColor}
 .ico{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
 /* 1 surface */
@@ -120,7 +124,7 @@
 
 <header class="hdr">
   <div class="wrap hdr-in">
-    <a class="brand" href="index.html" aria-label="Black Mountain Seafood home"><img src="img/logo.jpg" alt=""><b>Black Mountain Seafood</b></a>
+    <a class="brand" href="index.html" aria-label="Black Mountain Seafood home"><img src="img/mark.jpg" alt=""><b>Black Mountain Seafood</b></a>
     <button class="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
     <nav class="nav" aria-label="Main">
       <a href="index.html" aria-current="page">Home</a>
@@ -140,7 +144,7 @@
   <div class="wrap hero-grid">
     <div>
       <h1 class="split">Give thanks for fish.</h1>
-      <p class="lede">Fresh Atlantic catch brought to the mountains every Friday and Saturday.</p>
+      <p class="lede">Fresh Atlantic catch + more brought to the mountains every Friday and Saturday.</p>
       <div class="now">
         <div class="status" data-status><i></i><span>Checking hours&hellip;</span></div>
         <p>213 E State St, Black Mountain</p>
@@ -152,6 +156,10 @@
         <a class="btn btn-ghost" href="mailto:hello@blackmountainseafood.com?subject=Question%20for%20Black%20Mountain%20Seafood"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>Email us</a>
         <a class="btn btn-ghost" href="#weekly">Get the weekly catch list</a>
       </div>
+      <div class="hero-soc"><span>Follow us</span>
+        <a href="https://www.instagram.com/blackmountainseafood/" target="_blank" rel="noopener" aria-label="Black Mountain Seafood on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2.2c-2.7 0-3 0-4 .1-3.6.2-5.5 2-5.7 5.7-.1 1-.1 1.3-.1 4s0 3 .1 4c.2 3.6 2 5.5 5.7 5.7 1 .1 1.3.1 4 .1s3 0 4-.1c3.6-.2 5.5-2 5.7-5.7.1-1 .1-1.3.1-4s0-3-.1-4c-.2-3.6-2-5.5-5.7-5.7-1-.1-1.3-.1-4-.1zm0 1.8c2.6 0 2.9 0 4 .1 2.6.1 3.8 1.4 3.9 3.9.1 1 .1 1.4.1 4s0 2.9-.1 4c-.1 2.5-1.3 3.8-3.9 3.9-1 .1-1.4.1-4 .1s-2.9 0-4-.1c-2.6-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.4-.1-4s0-2.9.1-4C4.2 5.5 5.4 4.2 8 4.1c1-.1 1.4-.1 4-.1z"/></svg></a>
+        <a href="https://www.facebook.com/profile.php?id=61583040272928" target="_blank" rel="noopener" aria-label="Black Mountain Seafood on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8V6.5c0-.7.5-1 1-1h2V2h-3c-3 0-4 2-4 4.3V8H8v3.6h2V22h4V11.6h2.8L17 8z"/></svg></a>
+      </div>
     </div>
     <div class="logo"><img src="img/logo.jpg" alt="Black Mountain Seafood logo: a white conch shell under sunlit water with the shop name arched above"></div>
   </div>
@@ -161,7 +169,7 @@
 <!-- 2 FRESH WATER -->
 <section class="sec">
   <div class="wrap">
-    <div class="sec-head"><h2>Some of it comes from mountain lakes, too.</h2><p class="lede">Not everything in the case is from the sea. Tap a fish to meet it.</p></div>
+    <div class="sec-head"><h2>Some of our fish are freshwater too.</h2><p class="lede">Tap a fish to meet it.</p></div>
     <div class="fresh" data-fresh></div>
   </div>
 </section>
@@ -201,7 +209,7 @@
 
 <!-- 5 REEL -->
 <section class="reel" aria-label="Photos of seafood dishes">
-  <div class="wrap reel-head"><div class="sec-head" style="margin-bottom:0"><h2>What our fish turns into.</h2><p class="lede">Real plates from our kitchen and yours. Scroll on.</p></div></div>
+  <div class="wrap reel-head"><div class="sec-head" style="margin-bottom:0"><h2>Customer Foodie Pics</h2><p class="lede">Real plates from our kitchen and yours. Scroll on.</p></div></div>
   <div class="reel-track">
     <figure class="reel-item"><div class="ph"><img src="img/f-scallops3.jpg" alt="Seared scallops with herbs and tomatoes" loading="lazy"></div><p>Seared scallops <em>sweet and quick</em></p></figure>
     <figure class="reel-item"><div class="ph"><img src="img/f-oysters.jpg" alt="Oysters on the half shell with cocktail sauce" loading="lazy"></div><p>Oysters on the half shell <em>raw bar</em></p></figure>
@@ -220,11 +228,11 @@
   <div class="wrap story-tease">
     <div style="position:relative">
       <div class="ph" data-lb><img src="img/owners.jpg" alt="Carolyn and Bruce on the steps of the teal Black Mountain Seafood shop" loading="lazy" data-speed=".4"></div>
-      <div class="ph small" data-lb><img src="img/shells.jpg" alt="Seashells and lemons on a lace tablecloth" loading="lazy"></div>
+      <div class="ph small" data-lb><img src="img/sale.jpg" alt="The day the shop changed hands: two couples smiling in an office, one holding the signed papers" loading="lazy" style="object-position:50% 30%"></div>
     </div>
     <div>
       <div class="sec-head" style="margin-bottom:0"><h2>Ocean roots. Mountain people now.</h2></div>
-      <p class="lede" style="margin-top:16px">Carolyn grew up in the Virgin Islands and Bruce on Long Island. They were weekly regulars at this little shop before they took it over in 2025, and they're carrying on its legacy of great, fresh seafood in the mountains.</p>
+      <p class="lede" style="margin-top:16px">With roots in the Virgin Islands and Long Island, Carolyn and Bruce are now longtime mountain dwellers with a lifelong love of the sea. Once weekly regulars at the Fairview fish shop, they took over the business in 2025, continuing its tradition of bringing fresh seafood to the mountains.</p>
       <blockquote class="quote">&ldquo;You can definitely taste the freshness.&rdquo;<cite>Bruce, to Black Mountain News</cite></blockquote>
       <a class="btn btn-ink" href="story.html">Read our story</a>
     </div>
@@ -236,9 +244,9 @@
   <div class="wrap">
     <div class="sec-head"><h2>&ldquo;What's your best fish fry recipe?&rdquo;</h2><p class="lede">Good question. It lives right here, along with our other favorites.</p></div>
     <div class="rec-grid">
-      <a class="rec" href="recipes.html#fish-fry"><div class="ph"><img src="img/f-fish-fry.jpg" alt="Golden fried fish fillets with a creamy dipping sauce" loading="lazy"></div><h3>Friday Fish Fry</h3><p>Crispy, golden, and the one everybody asks about.</p></a>
+      <a class="rec" href="recipes.html#fish-fry"><div class="ph"><img src="img/f-fish-fry.jpg" alt="Golden fried fish fillets with a creamy dipping sauce" loading="lazy"></div><h3>Quick and Easy Fish Fry</h3><p>Crispy, golden, and the one everybody asks about.</p></a>
       <a class="rec" href="recipes.html#shrimp-grits"><div class="ph"><img src="img/f-shrimp-grits.jpg" alt="Shrimp and grits" loading="lazy"></div><h3>Shrimp and Grits</h3><p>Creamy grits, garlicky shrimp, done in 30 minutes.</p></a>
-      <a class="rec" href="recipes.html#scallops"><div class="ph"><img src="img/f-seared-scallops.jpg" alt="Golden seared scallops" loading="lazy"></div><h3>Brown Butter Scallops</h3><p>Hot pan, two minutes a side, total showstopper.</p></a>
+      <a class="rec" href="recipes.html#pan-seared"><div class="ph"><img src="img/pan-seared.jpg" alt="Pan-seared white fish topped with a green olive, caper and herb dressing" loading="lazy"></div><h3>Pan-Seared White Fish with Olive &amp; Caper Dressing</h3><p>Golden fillets under a bright, herby dressing.</p></a>
     </div>
     <p style="margin-top:34px"><a class="btn btn-buoy" href="recipes.html">Open the recipe box</a></p>
   </div>
@@ -248,7 +256,7 @@
 <section class="sec">
   <div class="wrap follow-grid">
     <div>
-      <div class="sec-head" style="margin-bottom:0"><h2>We post every weekend we're open.</h2><p class="lede">Catch the case, the specials and the sold-out signs in our Instagram stories every Friday and Saturday.</p></div>
+      <div class="sec-head" style="margin-bottom:0"><h2>We post every weekend we're open.</h2><p class="lede">We&rsquo;d love for you to follow along!</p></div>
       <div class="soc">
         <a href="https://www.instagram.com/blackmountainseafood/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2.2c-2.7 0-3 0-4 .1-3.6.2-5.5 2-5.7 5.7-.1 1-.1 1.3-.1 4s0 3 .1 4c.2 3.6 2 5.5 5.7 5.7 1 .1 1.3.1 4 .1s3 0 4-.1c3.6-.2 5.5-2 5.7-5.7.1-1 .1-1.3.1-4s0-3-.1-4c-.2-3.6-2-5.5-5.7-5.7-1-.1-1.3-.1-4-.1zm0 1.8c2.6 0 2.9 0 4 .1 2.6.1 3.8 1.4 3.9 3.9.1 1 .1 1.4.1 4s0 2.9-.1 4c-.1 2.5-1.3 3.8-3.9 3.9-1 .1-1.4.1-4 .1s-2.9 0-4-.1c-2.6-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.4-.1-4s0-2.9.1-4C4.2 5.5 5.4 4.2 8 4.1c1-.1 1.4-.1 4-.1z"/></svg><span>@blackmountainseafood<small>Stories every Friday and Saturday</small></span></a>
         <a href="https://www.facebook.com/profile.php?id=61583040272928" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8V6.5c0-.7.5-1 1-1h2V2h-3c-3 0-4 2-4 4.3V8H8v3.6h2V22h4V11.6h2.8L17 8z"/></svg><span>Black Mountain Seafood on Facebook<small>Weekend recaps and news</small></span></a>
@@ -267,7 +275,7 @@
 <section class="sec">
   <div class="wrap visit-grid">
     <div>
-      <div class="sec-head" style="margin-bottom:0"><h2>The little teal shop on State Street.</h2><p class="lede">213 E State St, Black Mountain, NC 28711. Look for the life ring and the Adirondack chairs on the porch.</p></div>
+      <div class="sec-head" style="margin-bottom:0"><h2>The little fish shop at the edge of town.</h2><p class="lede">213 E State St, Black Mountain, NC 28711. Look for the open sign and the Adirondack chairs on the porch.</p></div>
       <ul class="hours">
         <li class="off" data-day="0"><span>Sunday</span><span>Closed</span></li>
         <li class="off" data-day="1"><span>Monday</span><span>Closed</span></li>
@@ -290,7 +298,7 @@
 <!-- 10 FIELD GUIDE -->
 <section class="sec">
   <div class="wrap">
-    <div class="sec-head"><h2>Everything we often carry, by depth.</h2><p class="lede">Tap any fish for its scientific name and where it lives. Typical depths, approximate. The case changes every week, so the Wednesday email has what actually came in.</p></div>
+    <div class="sec-head"><h2>Everything we often carry, by depth.</h2><p class="lede">Tap any fish to learn its scientific name and where it lives. Depths are approximate. Our selection changes weekly. Check our Wednesday email for the upcoming fresh catch!</p></div>
     <ul class="guide" data-guide></ul>
   </div>
 </section>
@@ -304,7 +312,7 @@
     <p class="bottom-line">You've reached 2,000 ft. Swordfish hunt down here. Come up for air on Friday.</p>
     <div class="floor-grid">
       <div>
-        <a class="brand" href="index.html"><img src="img/logo.jpg" alt=""><b>Black Mountain Seafood</b></a>
+        <a class="brand" href="index.html"><img src="img/mark.jpg" alt=""><b>Black Mountain Seafood</b></a>
         <p class="tag">Give thanks for fish.</p>
         <p>Fresh Atlantic catch and more, every Friday and Saturday in Black Mountain, NC.</p>
         <div class="socials">
@@ -316,17 +324,17 @@
       </div>
       <div><h4>Hours</h4><ul><li>Friday 10am to 6pm</li><li>Saturday 10am to 1pm</li><li><span data-status></span></li></ul></div>
       <div><h4>Find us</h4><ul><li>213 E State St</li><li>Black Mountain, NC 28711</li><li><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Black+Mountain+Seafood,+213+E+State+St,+Black+Mountain,+NC+28711" target="_blank" rel="noopener">Get directions</a></li><li><a href="tel:+18284171057">(828) 417-1057</a></li><li><a href="mailto:hello@blackmountainseafood.com">hello@blackmountainseafood.com</a></li></ul></div>
-      <div><h4>Explore</h4><ul><li><a href="visit.html">Visit and FAQ</a></li><li><a href="recipes.html">Recipe box</a></li><li><a href="story.html">Our story</a></li><li><a href="index.html#weekly">Weekly email</a></li><li><a href="https://www.blackmountainnews.com/story/news/2026/07/24/black-mountain-seafoods-new-owners-want-to-carry-on-legacy/91020029007/" target="_blank" rel="noopener">In the news</a></li><li><a href="https://www.explorethevalley.org/" target="_blank" rel="noopener">Chamber member</a></li></ul></div>
+      <div><h4>Explore</h4><ul><li><a href="visit.html">Visit and FAQ</a></li><li><a href="recipes.html">Recipe box</a></li><li><a href="story.html">Our story</a></li><li><a href="index.html#weekly">Weekly email</a></li><li><a href="https://blackmountainmarket.org/" target="_blank" rel="noopener">BM Tailgate Market</a></li><li><a href="https://www.explorethevalley.org/" target="_blank" rel="noopener">Chamber member</a></li></ul></div>
     </div>
     <div class="floor-bottom"><span>&copy; <span data-year>2026</span> Black Mountain Seafood</span><span>Site by <a href="https://jrns-hub.github.io/bearly-technical/" target="_blank" rel="noopener">Bearly Technical</a></span></div>
-    <p class="credits">Species illustrations: NOAA Fisheries and U.S. Fish &amp; Wildlife Service (public domain); branzino by Almae scientia (CC BY 4.0); Argentine red shrimp photo by Assianir (CC BY-SA 3.0), via Wikimedia Commons.</p>
+    <p class="credits">Species illustrations: NOAA Fisheries and U.S. Fish &amp; Wildlife Service (public domain); branzino by Almae scientia (CC BY 4.0), via Wikimedia Commons. Wild Argentine red shrimp photo supplied by Black Mountain Seafood.</p>
   </div>
 </footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
-<script src="species.js?v=9"></script>
-<script src="site.js?v=9"></script>
+<script src="species.js?v=10"></script>
+<script src="site.js?v=10"></script>
 </body>
 </html>
